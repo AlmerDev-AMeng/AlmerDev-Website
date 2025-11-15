@@ -1,0 +1,1192 @@
+* {
+  font-family: poppins, sans-serif;
+  box-sizing: border-box;
+}
+body {
+  font-family: poppins, sans-serif;
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+html {
+  scroll-behavior: smooth;
+}
+html,
+body {
+  overflow-x: hidden;
+}
+.AlmerDev-judul {
+  font-size: 62px;
+  letter-spacing: 15px;
+  text-shadow: 0px 0px 10px #ffd500;
+}
+ul:not(.container) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  margin: 0;
+  background: linear-gradient(to right, #ffebb323, #0000008e);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid #ffebb375;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  transition: text-shadow 0.3s ease, font-size 0.3s ease;
+  font-size: 35px;
+  margin-left: 30px;
+}
+.navbar a:hover {
+  text-shadow: 0px 0px 10px #ffebb3;
+}
+.active {
+  color: #ffebb3;
+}
+#humburger-menu {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 32px;
+  display: none;
+}
+#humburger-menu:hover {
+  color: #ffebb3;
+}
+
+.AlmerDev {
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 32px;
+  transition: all 0.3s ease;
+}
+.AlmerDev:hover {
+  text-shadow: 0px 0px 10px #ffebb3;
+}
+
+.profile-image {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  margin: 20px auto;
+  display: block;
+  margin-bottom: -30px;
+  border: 7px solid #ffebb3;
+}
+.Home {
+  margin-top: 120px;
+  text-align: center;
+}
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  opacity: 0.5;
+  filter: blur(10px);
+  object-fit: cover;
+}
+
+.typewriter {
+  display: inline-block;
+  position: relative;
+  top: -60px;
+  font-family: monospace;
+  overflow: hidden; /* Sembunyikan teks yang belum muncul */
+  border-right: 5px solid rgb(255, 255, 255); /* Simulasi kursor */
+  white-space: nowrap;
+  flex-direction: column;
+}
+
+.text {
+  min-height: 70px;
+}
+
+.main .text {
+  color: #ffebb3;
+  font-family: poppins, sans-serif;
+  position: relative;
+  font-size: 2.26rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.main .text.first-text {
+  color: #fff;
+}
+.text.sec-text::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  border-left: 2px solid #ffebb3;
+  animation: animate 4s steps(12) infinite;
+}
+
+@keyframes animate {
+  40%,
+  60% {
+    left: 100%;
+  }
+  100% {
+    left: 0%;
+  }
+}
+
+.animation {
+  height: 70px;
+  overflow: hidden;
+  margin-left: 0.5rem;
+}
+
+.animation > div > div {
+  font-size: 40px;
+  width: 500px;
+  height: 60px;
+  margin-bottom: 2.45rem;
+  display: inline-block;
+  font-weight: 700;
+  margin-left: 10px;
+}
+
+.animation div:first-child {
+  animation: text-animation 8s infinite;
+}
+
+.first div {
+  background-color: #20a7d8;
+  border-radius: 10px;
+  text-shadow: 0 0 7px rgba(255, 255, 255, 0.3),
+    0 0 3px rgba(255, 255, 255, 0.3);
+}
+.second div {
+  background-color: #cd921e;
+  border-radius: 10px;
+  text-shadow: 0 0 7px rgba(255, 255, 255, 0.3),
+    0 0 3px rgba(255, 255, 255, 0.3);
+}
+.third div {
+  background-color: #c10528;
+  border-radius: 10px;
+  text-shadow: 0 0 7px rgba(255, 255, 255, 0.3),
+    0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+@keyframes text-animation {
+  0% {
+    margin-top: 0;
+  }
+  10% {
+    margin-top: 0;
+  }
+  20% {
+    margin-top: -5.62rem;
+  }
+  30% {
+    margin-top: -5.62rem;
+  }
+  40% {
+    margin-top: -11.24rem;
+  }
+  60% {
+    margin-top: -11.24rem;
+  }
+  70% {
+    margin-top: -5.62rem;
+  }
+  80% {
+    margin-top: -5.62rem;
+  }
+  90% {
+    margin-top: 0;
+  }
+  100% {
+    margin-top: 0;
+  }
+}
+
+.biodata {
+  width: 90%;
+  margin: 0 auto;
+  padding: 20px;
+  background: radial-gradient(circle, #433e2958, #37373778);
+  border-radius: 10px;
+  box-shadow: 0 0 40px #ffebb356;
+  text-align: left;
+  font-size: 1.5em;
+}
+.biodata h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #ffebb3;
+}
+.biodata p {
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+.line {
+  width: 90%;
+  height: 2px;
+  background-color: #ffebb3;
+  margin: 0 auto;
+  border: none;
+}
+
+.Game {
+  position: relative;
+  width: 90%;
+  margin: 0 auto;
+  margin-top: 100px;
+  padding: 20px;
+  background: linear-gradient(to left, #433e2958, #37373778);
+  border-radius: 10px;
+  box-shadow: 0 0 40px #ffebb356;
+  text-align: center;
+}
+.Game h2 {
+  font-size: 2.8em;
+  margin-bottom: 10px;
+  color: #ffebb3;
+}
+.Game p {
+  color: #ffffff;
+  line-height: 1.6;
+  font-size: 1.5em;
+}
+.Game h1 {
+  font-size: 4.5em;
+  margin-bottom: 20px;
+  color: #ffebb3;
+}
+
+.container {
+  width: 96%;
+  scale: 1.2;
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  height: 200px;
+  gap: 15px;
+  transition: 0.3s;
+}
+
+.container li {
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 150px;
+  border-radius: 50px;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1.2px solid #ffebb3;
+  box-shadow: 0 0 10px #ffebb372;
+}
+
+.container li img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.container li,
+.container li img {
+  transition: 0.3s;
+}
+.container li .content {
+  transition: 1.5s ease;
+}
+.container span {
+  text-align: center;
+  width: 75%;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.container h2 {
+  font-size: 20px;
+  margin-bottom: 5px;
+  line-height: 4px;
+  white-space: nowrap;
+  color: #ffebb3;
+}
+
+.container i {
+  font-size: 20px;
+  line-height: 4px;
+  margin-bottom: 5px;
+  white-space: nowrap;
+  color: #ffebb3;
+  margin-top: 20px;
+}
+.container li .content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  color: #ffffff;
+  padding: 15px;
+  background: linear-gradient(
+    0deg,
+    rgba(0 0 0 / 70%) 10%,
+    rgba(0 0 0 / 0%) 100%
+  );
+  opacity: 0;
+  visibility: hidden;
+}
+
+.container:hover {
+  gap: 5px;
+}
+
+.container li .content span {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  bottom: 0px;
+  translate: -50%;
+  scale: 0.05;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.container li:hover {
+  flex: 0 1 300px;
+  scale: 1.1;
+  z-index: 10;
+  opacity: 1;
+  box-shadow: 0 0 50px #000000;
+}
+.container li:hover .content {
+  opacity: 1;
+  visibility: visible;
+}
+.container li:hover span {
+  visibility: visible;
+  opacity: 1;
+  scale: 1;
+}
+
+.unity-logo {
+  position: absolute;
+  top: 20px;
+  left: 58%;
+  width: 50%;
+  z-index: 10;
+  filter: drop-shadow(0 0 35px rgb(0, 0, 0));
+  rotate: 10deg;
+}
+.unity p {
+  padding-top: 60px;
+  padding-left: 40px;
+  font-size: 25px;
+  width: 71%;
+  color: #ffebb3;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.About:not(.SD) {
+  width: 90%;
+  margin: 0 auto;
+  padding: 20px;
+  background: linear-gradient(to right, #433e2958, #37373778);
+  border-radius: 10px;
+  box-shadow: 0 0 100px #ffebb356;
+  margin-top: 100px;
+  font-size: 1.5em;
+  text-align: center;
+}
+.About h1 {
+  font-size: 2.8em;
+  margin-bottom: 20px;
+  color: #ffebb3;
+}
+.About p:not(.SD p) {
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  color: #ffebb3;
+}
+/* From Uiverse.io by roroland */
+.button {
+  --fs: 1.5em;
+  --col1: rgb(70, 45, 0);
+  --col2: #ffebb3;
+  --col3: #ffebb3;
+  --col4: rgb(99, 64, 0);
+  --pd: 0.5em 0.65em;
+
+  font-family: poppins, sans-serif;
+  font-weight: 700;
+  display: grid;
+  justify-content: center;
+  appearance: none;
+  border: 0;
+  grid-template-columns: min-content 1fr;
+  padding: var(--pd);
+  margin: 0 auto;
+  font-size: var(--fs);
+  color: var(--col1);
+  background-color: var(--col3);
+  border-radius: 6px;
+  text-shadow: 1px 1px var(--col4);
+  box-shadow: inset -2px 1px 1px var(--col2), inset 2px 1px 1px var(--col2);
+  position: relative;
+  transition: all 0.75s ease-out;
+  transform-origin: center;
+  cursor: pointer;
+}
+
+.button:hover {
+  color: var(--col4);
+  box-shadow: inset -2px 1px 1px var(--col2), inset 2px 1px 1px var(--col2),
+    inset 0px -2px 20px var(--col4), 0px 20px 30px var(--col3),
+    0px -20px 30px var(--col2), 1px 2px 20px var(--col4);
+  text-shadow: 1px 1px var(--col2);
+}
+
+.button:active {
+  animation: offset 1s ease-in-out infinite;
+  outline: 2px solid var(--col2);
+  outline-offset: 0;
+}
+
+.button::after,
+.button::before {
+  content: "";
+  align-self: center;
+  justify-self: center;
+  height: 0.5em;
+  margin: 0 0.5em;
+  grid-column: 1;
+  grid-row: 1;
+  opacity: 1;
+}
+
+.button::after {
+  position: relative;
+  border: 2px solid var(--col4);
+  border-radius: 50%;
+  transition: all 0.5s ease-out;
+  height: 0.1em;
+  width: 0.1em;
+}
+
+.button:hover::after {
+  border: 2px solid var(--col3);
+  transform: rotate(-120deg) translate(10%, 140%);
+}
+
+.button::before {
+  border-radius: 50% 0%;
+  border: 4px solid var(--col4);
+  box-shadow: inset 1px 1px var(--col2);
+  transition: all 1s ease-out;
+  transform: rotate(45deg);
+  height: 0.45em;
+  width: 0.45em;
+}
+
+.button:hover::before {
+  border-radius: 50%;
+  border: 4px solid var(--col1);
+  transform: scale(1.25) rotate(0deg);
+  animation: blink 1.5s ease-out 1s infinite alternate;
+}
+
+.button:hover > span {
+  filter: contrast(150%);
+}
+
+@keyframes blink {
+  0% {
+    transform: scale(1, 1) skewX(0deg);
+    opacity: 1;
+  }
+
+  5% {
+    transform: scale(1.5, 0.1) skewX(10deg);
+    opacity: 0.5;
+  }
+
+  10%,
+  35% {
+    transform: scale(1, 1) skewX(0deg);
+    opacity: 1;
+  }
+
+  40% {
+    transform: scale(1.5, 0.1) skewX(10deg);
+    opacity: 0.25;
+  }
+
+  45%,
+  100% {
+    transform: scale(1, 1) skewX(0deg);
+    opacity: 1;
+  }
+}
+
+@keyframes offset {
+  50% {
+    outline-offset: 0.15em;
+    outline-color: var(--col1);
+  }
+
+  55% {
+    outline-offset: 0.1em;
+    transform: translateY(1px);
+  }
+
+  80%,
+  100% {
+    outline-offset: 0;
+  }
+}
+
+.Skills {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background: linear-gradient(to right, #58502e78, #37373778);
+  border-radius: 20px;
+  box-shadow: 0 0 40px #ffebb356;
+  text-align: left;
+  padding-bottom: 40px;
+}
+.what {
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.skill-container {
+  background-color: #ffebb36b;
+  height: auto;
+  border-radius: 1rem;
+}
+.skill {
+  height: 100%;
+  border-radius: 1rem;
+  transition: width 0.5s ease-in-out;
+}
+.html-skill {
+  width: 90%;
+  height: auto;
+  background: linear-gradient(to right, #ffa07b, #ff4800);
+  animation: html-skill-animation 4s ease-in-out infinite alternate;
+}
+.css-skill {
+  width: 75%;
+  height: auto;
+  background: linear-gradient(to right, #00d4ff, #003cff);
+  animation: css-skill-animation 4s ease-in-out infinite alternate;
+}
+.js-skill {
+  width: 30%;
+  height: auto;
+  background: linear-gradient(to right, #fff27e, #f4dc3c);
+  animation: js-skill-animation 4s ease-in-out infinite alternate;
+}
+.py-skill {
+  width: 40%;
+  height: auto;
+  background: linear-gradient(to right, #306998, #ffd43b);
+  animation: py-skill-animation 4s ease-in-out infinite alternate;
+}
+.csarph-skill {
+  width: 80%;
+  height: auto;
+  background: linear-gradient(to right, #00b7ff, #68217a);
+  animation: csharp-skill-animation 4s ease-in-out infinite alternate;
+}
+
+@keyframes html-skill-animation {
+  0% {
+    width: 10%;
+  }
+  10% {
+    width: 10%;
+  }
+  70% {
+    width: 90%;
+  }
+  100% {
+    width: 90%;
+  }
+}
+
+@keyframes css-skill-animation {
+  0% {
+    width: 10%;
+  }
+  10% {
+    width: 10%;
+  }
+  70% {
+    width: 75%;
+  }
+  100% {
+    width: 75%;
+  }
+}
+
+@keyframes js-skill-animation {
+  0% {
+    width: 10%;
+  }
+  10% {
+    width: 10%;
+  }
+  70% {
+    width: 20%;
+  }
+  100% {
+    width: 20%;
+  }
+}
+
+@keyframes py-skill-animation {
+  0% {
+    width: 10%;
+  }
+  10% {
+    width: 10%;
+  }
+  70% {
+    width: 40%;
+  }
+  100% {
+    width: 40%;
+  }
+}
+@keyframes csharp-skill-animation {
+  0% {
+    width: 10%;
+  }
+  10% {
+    width: 10%;
+  }
+  70% {
+    width: 80%;
+  }
+  100% {
+    width: 80%;
+  }
+}
+
+.html-skill h2,
+.css-skill h2,
+.js-skill h2,
+.py-skill h2,
+.csarph-skill h2 {
+  margin: 20px;
+  font-size: 22px;
+  font-weight: 700;
+  text-shadow: #000000a4 0px 0px 15px;
+}
+.Pendidikan {
+  text-align: left;
+  margin-left: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.Jenjang {
+  background-color: #0000004b;
+  border-radius: 20px;
+  width: 400px;
+  height: 230px;
+  margin-right: 20px;
+  margin-bottom: 50px;
+  border: 3px solid #ffebb3;
+  transition: all 0.3s ease;
+}
+.Jenjang:hover {
+  background-color: #0000006b;
+  transform: scale(1.02);
+  box-shadow: 0 0 30px #ffebb3;
+}
+.Jenjang h3 {
+  font-size: 1.3em;
+  color: white;
+  padding: 20px;
+}
+
+.Penghargaan {
+  text-align: left;
+  margin-left: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.txt-about {
+  color: #ffebb3;
+  font-size: 4rem;
+}
+
+.Penghargaan-Deskripsi {
+  padding: 10px;
+  background-color: #0000004b;
+  font-size: 1.2em;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+}
+.Penghargaan h2 {
+  font-size: 2.8em;
+  color: #ffebb3;
+}
+.Pendidikan h2 {
+  font-size: 2.8em;
+  color: #ffebb3;
+}
+
+.Sosmed {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.Sosmed a {
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+.Sosmed .yt {
+  text-decoration: none;
+  color: #ffebb3;
+  font-size: 25px;
+  margin: 0 20px;
+  padding: 10px 15px;
+  border-radius: 50%;
+  border: 3px solid #ffebb3;
+  box-shadow: 0 0 10px #ffebb3;
+}
+.Sosmed .ig {
+  text-decoration: none;
+  color: #ffebb3;
+  font-size: 25px;
+  margin: 0 20px;
+  padding: 10px 20px;
+  border-radius: 50%;
+  border: 3px solid #ffebb3;
+  box-shadow: 0 0 10px #ffebb3;
+}
+.Sosmed .tt {
+  text-decoration: none;
+  color: #ffebb3;
+  font-size: 25px;
+  margin: 0 20px;
+  padding: 10px 20px;
+  border-radius: 50%;
+  border: 3px solid #ffebb3;
+  box-shadow: 0 0 10px #ffebb3;
+}
+
+.Sosmed a:hover {
+  transform: scale(1.2);
+  background-color: #ffebb3;
+  color: black;
+  box-shadow: 0 0 20px #ffebb3;
+}
+.contact-container {
+  max-width: 600px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-container h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #1e88e5;
+  text-align: center;
+}
+
+.contact-container p {
+  margin-bottom: 25px;
+  text-align: center;
+  color: #666;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #1e88e5;
+  outline: none;
+}
+
+.contact-form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #1e88e5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #1565c0;
+}
+@media (max-width: 900px) {
+  body {
+    font-size: 16px;
+  }
+
+  .AlmerDev-judul {
+    font-size: 42px;
+    letter-spacing: 10px;
+  }
+
+  .typewriter {
+    font-size: 18px;
+    top: -40px;
+  }
+
+  .main h1 {
+    font-size: 2.5rem;
+  }
+
+  .animation > div > div {
+    font-size: 30px;
+    width: auto;
+    height: auto;
+    margin-bottom: 3.5rem;
+    margin-left: 0;
+  }
+
+  .profile-image {
+    width: 160px;
+    height: 160px;
+    border-width: 5px;
+  }
+
+  .biodata {
+    font-size: 1.2em;
+    padding: 15px;
+  }
+
+  .biodata h1 {
+    font-size: 2em;
+  }
+
+  .Game {
+    padding: 15px;
+  }
+
+  .Game h1 {
+    font-size: 3em;
+  }
+
+  .Game h2 {
+    font-size: 2.2em;
+  }
+
+  .Game p {
+    font-size: 1.2em;
+  }
+
+  .unity p {
+    font-size: 1.1em;
+    padding: 20px;
+    width: 90%;
+  }
+
+  .unity-logo {
+    width: 80%;
+    position: static;
+    rotate: 0deg;
+    display: block;
+    margin: 0 auto;
+  }
+
+  /* Container untuk game & video */
+  .container {
+    flex-direction: column;
+    align-items: center;
+    scale: 1;
+    gap: 25px;
+    height: auto;
+    margin-top: 30px;
+  }
+
+  .container li {
+    flex: 0 0 auto;
+    width: 90%;
+    height: 200px;
+  }
+
+  .container li img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .container h2 {
+    font-size: 18px;
+  }
+
+  .container i {
+    font-size: 18px;
+  }
+
+  .container li:hover {
+    flex: 0 0 auto;
+    scale: 1;
+    box-shadow: 0 0 20px #000000;
+  }
+
+  .container:hover {
+    gap: 25px;
+  }
+
+  .container li .content span {
+    scale: 1;
+    visibility: visible;
+    opacity: 1;
+    bottom: 10px;
+  }
+
+  .navbar a {
+    font-size: 24px;
+  }
+
+  .AlmerDev {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  #humburger-menu {
+    display: inline-block;
+  }
+  .navbar {
+    position: absolute;
+    top: 100%;
+    right: -1000%;
+    background: linear-gradient(
+      -90deg,
+      rgb(20, 20, 20),
+      rgba(20, 20, 20, 0.726),
+      rgba(20, 20, 20, 0)
+    );
+    z-index: 1000;
+    transition: right 0.5s ease;
+    width: 20rem;
+    height: 100vh;
+  }
+  .navbar.active {
+    right: 0;
+  }
+  .navbar a {
+    display: block;
+    margin: 1.5rem;
+    padding: 0.5rem;
+    text-align: center;
+    text-align: right;
+  }
+  body {
+    font-size: 14px;
+  }
+
+  .AlmerDev-judul {
+    font-size: 32px;
+    letter-spacing: 5px;
+  }
+
+  .typewriter {
+    font-size: 16px;
+    top: -20px;
+  }
+
+  .main h1 {
+    font-size: 1.8rem;
+  }
+
+  .animation > div > div {
+    font-size: 20px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 3.7rem;
+    margin-left: 0;
+    border-radius: 5px;
+  }
+
+  .profile-image {
+    width: 120px;
+    height: 120px;
+    border-width: 4px;
+    margin-bottom: 0;
+  }
+
+  .biodata {
+    font-size: 1em;
+    padding: 10px;
+  }
+
+  .biodata h1 {
+    font-size: 1.5em;
+  }
+
+  .Game {
+    padding: 10px;
+  }
+
+  .Game h1 {
+    font-size: 2.5em;
+  }
+
+  .Game h2 {
+    font-size: 1.8em;
+  }
+
+  .Game p {
+    font-size: 1em;
+  }
+
+  .unity p {
+    font-size: 1em;
+    padding: 10px;
+    width: 100%;
+  }
+
+  .unity-logo {
+    position: static;
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    rotate: 0deg;
+  }
+
+  /* ===== Container Games & Video - Stack to Vertical ===== */
+  .container {
+    flex-direction: column;
+    align-items: center;
+    scale: 1;
+    gap: 25px;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .container li {
+    flex: 0 0 auto;
+    width: 80%;
+    height: 180px;
+  }
+
+  .container li img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .container h2 {
+    font-size: 16px;
+  }
+
+  .container i {
+    font-size: 16px;
+  }
+
+  .container li:hover {
+    flex: 0 0 auto;
+    scale: 1;
+    box-shadow: 0 0 15px #000000;
+  }
+
+  .container:hover {
+    gap: 25px;
+  }
+
+  .container li:hover .content {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .container li .content span {
+    scale: 1;
+    visibility: visible;
+    opacity: 1;
+    bottom: 10px;
+  }
+  .navbar a {
+    font-size: 20px;
+  }
+
+  .AlmerDev {
+    font-size: 24px;
+  }
+  #About h1 {
+    font-size: 1.7em;
+  }
+  .Pendidikan {
+    flex-direction: column;
+  }
+  .Penghargaan {
+    flex-direction: column;
+  }
+  .txt-about {
+    font-size: 1.9em;
+  }
+  .Jenjang {
+    width: 300px;
+    height: 230px;
+  }
+  .Pendidikan h2 {
+    font-size: 2rem;
+    text-align: center;
+  }
+  .Penghargaan h2 {
+    font-size: 2rem;
+    text-align: center;
+  }
+  .Sosmed .yt,
+  .Sosmed .ig,
+  .Sosmed .tt {
+    font-size: 20px;
+  }
+}
